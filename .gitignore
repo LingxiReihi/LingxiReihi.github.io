@@ -6,10 +6,8 @@ dist-ssr/
 __pycache__/
 *.pyc
 .env
-data/
 backend/data.bak-*/
 backend/.restore-*/
-*.db
 *.db-wal
 *.db-shm
 .idea/
