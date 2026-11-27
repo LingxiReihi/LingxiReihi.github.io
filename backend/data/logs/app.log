@@ -1,1 +1,14 @@
 2026-11-27T15:22:16Z|auth|-|登录成功 username=admin ip=127.0.0.1
+2026-11-27T15:30:16Z|content|admin|创建内容 id=18 [article]《软件测试用例详解：概念、作用与编写八大要素》状态=draft
+2026-11-27T15:30:27Z|content|admin|更新（状态=draft）内容 id=18《软件测试用例详解：概念、作用与编写八大要素》
+2026-11-27T15:30:27Z|content|admin|状态变更 id=18《软件测试用例详解：概念、作用与编写八大要素》→ published
+2026-11-27T15:31:21Z|content|admin|创建内容 id=19 [article]《本文介绍等价类划分法编写测试用例：明确需求，划分有效与无效等价类，设计正向、逆向用例，并以QQ号、手机号验证为例演示完整用例设计。》状态=draft
+2026-11-27T15:31:21Z|content|admin|状态变更 id=19《本文介绍等价类划分法编写测试用例：明确需求，划分有效与无效等价类，设计正向、逆向用例，并以QQ号、手机号验证为例演示完整用例设计。》→ published
+2026-11-27T15:38:01Z|content|admin|创建内容 id=20 [article]《未命名》状态=draft
+2026-11-27T15:38:09Z|media|admin|内容 id=20《未命名》外链图片入库：成功 0，失败 12
+2026-11-27T15:39:46Z|content|admin|更新（状态=draft）内容 id=20《Ubuntu服务器用Docker部署SnowLuma+AstrBot QQ机器人教程》
+2026-11-27T15:40:37Z|upload|admin|上传素材 blog/2026/11/d05fcb99e6644dc4b512eac201bb2134.webp (11340B, 分类=blog)
+2026-11-27T15:41:09Z|content|admin|更新（状态=draft）内容 id=20《Ubuntu服务器用Docker部署SnowLuma+AstrBot QQ机器人教程》
+2026-11-27T15:42:00Z|content|admin|更新（状态=draft）内容 id=20《Ubuntu服务器用Docker部署SnowLuma+AstrBot QQ机器人教程》
+2026-11-27T15:43:05Z|content|admin|更新（状态=draft）内容 id=20《Ubuntu服务器用Docker部署SnowLuma+AstrBot QQ机器人教程》
+2026-11-27T15:43:05Z|content|admin|状态变更 id=20《Ubuntu服务器用Docker部署SnowLuma+AstrBot QQ机器人教程》→ published
